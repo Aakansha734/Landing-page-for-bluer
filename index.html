@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>hello bluer</title>
+
+  <!-- Google Font: Dancing Script -->
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500&display=swap" rel="stylesheet" />
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(180deg, #000 0%, #0a0a0a 100%);
+      color: #fff;
+      font-family: "Dancing Script", cursive;
+      overflow: hidden;
+    }
+
+    h1 {
+      font-size: 6rem;
+      font-weight: 500;
+      opacity: 0;
+      animation: fadeIn 3s ease forwards;
+      text-align: center;
+      letter-spacing: 1px;
+      line-height: 1.1;
+    }
+
+    .hello {
+      animation-delay: 0.2s;
+    }
+
+    .bluer {
+      color: #b0d4ff;
+      text-shadow: 0 0 20px rgba(176, 212, 255, 0.4);
+      animation-delay: 1s; /* appears slightly after 'hello' */
+    }
+
+    @keyframes fadeIn {
+      0% {
+        opacity: 0;
+        transform: translateY(40px);
+        filter: blur(10px);
+      }
+      100% {
+        opacity: 1;
+        transform: translateY(0);
+        filter: blur(0);
+      }
+    }
+  </style>
+</head>
+<body>
+  <h1 class="hello">hello</h1>
+  <h1 class="bluer">BLUER!</h1>
+</body>
+</html>
